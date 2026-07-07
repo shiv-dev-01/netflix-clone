@@ -1,0 +1,245 @@
+/* src/styles/movieModal.css */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 1000;
+  background-color: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  overflow-y: auto;
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+.modal-content {
+  width: 100%;
+  max-width: 850px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow-premium);
+  position: relative;
+  margin-bottom: 40px;
+}
+
+.modal-close-btn {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 1010;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: var(--text-color);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition-smooth);
+}
+
+.modal-close-btn:hover {
+  background-color: var(--text-color);
+  color: var(--bg-color);
+}
+
+.modal-hero {
+  position: relative;
+  height: 480px;
+  width: 100%;
+}
+
+.modal-banner-img {
+  width: 100%;
+  height: 100%;
+}
+
+.modal-hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(0deg, var(--bg-color) 0%, rgba(20, 20, 20, 0.4) 60%, rgba(20, 20, 20, 0.8) 100%);
+}
+
+.modal-hero-details {
+  position: absolute;
+  bottom: 40px;
+  left: 40px;
+  right: 40px;
+  z-index: 1005;
+}
+
+.modal-hero-details h2 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.modal-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.modal-btn {
+  padding: 10px 28px;
+  font-weight: 700;
+  border-radius: 4px;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: var(--transition-smooth);
+}
+
+.modal-btn.play {
+  background-color: var(--text-color);
+  color: var(--bg-color);
+}
+
+.modal-btn.play:hover {
+  background-color: rgba(255, 255, 255, 0.75);
+}
+
+.modal-btn.watchlist {
+  background-color: rgba(255, 255, 255, 0.15);
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+}
+
+.modal-btn.watchlist:hover {
+  background-color: rgba(255, 255, 255, 0.25);
+}
+
+.modal-btn.watchlist.added {
+  background-color: var(--success);
+  color: var(--bg-color);
+}
+
+.modal-body {
+  padding: 40px;
+  background-color: var(--bg-color);
+}
+
+.modal-info-columns {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.info-meta {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.rating-tag {
+  color: var(--success);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.year-tag, .runtime-tag, .network-tag {
+  color: var(--text-secondary);
+}
+
+.modal-summary {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-color);
+}
+
+.info-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-size: 0.9rem;
+}
+
+.sidebar-group .label {
+  color: var(--text-secondary);
+  margin-right: 8px;
+}
+
+.sidebar-group .val {
+  color: var(--text-color);
+}
+
+/* Episodes section */
+.modal-episodes-section h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.episode-loader {
+  height: 100px;
+  border-radius: 6px;
+}
+
+.episodes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.episode-row {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 16px;
+  border-radius: 6px;
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-color);
+  transition: var(--transition-smooth);
+}
+
+.episode-row:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.ep-num {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--text-secondary);
+  min-width: 24px;
+}
+
+.ep-thumb {
+  width: 120px;
+  height: 70px;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.ep-details {
+  flex-grow: 1;
+}
+
+.ep-details h5 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.ep-details p {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+.ep-duration {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+}

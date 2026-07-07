@@ -1,0 +1,120 @@
+/* src/styles/search.css */
+.search-page {
+  padding: 110px 4% 60px;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.search-input-wrapper {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto 40px;
+  padding: 14px 20px;
+  border-radius: 8px;
+}
+
+.search-field-icon {
+  color: var(--text-secondary);
+  margin-right: 14px;
+}
+
+.search-field-input {
+  flex-grow: 1;
+  background: none;
+  border: none;
+  outline: none;
+  font-size: 1.1rem;
+  color: var(--text-color);
+}
+
+.search-field-input::placeholder {
+  color: var(--text-secondary);
+}
+
+.search-spinner {
+  color: var(--primary);
+  animation: spin 1s linear infinite;
+}
+
+/* Suggestion Keywords */
+.suggestions-section {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.suggestions-section h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+}
+
+.suggestions-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.suggestion-tag {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: var(--text-color);
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border: 1px solid var(--border-color);
+  transition: var(--transition-smooth);
+}
+
+.suggestion-tag:hover {
+  background-color: var(--text-color);
+  color: var(--bg-color);
+  transform: scale(1.05);
+}
+
+/* Search results Grid */
+.search-results-section {
+  margin-top: 20px;
+}
+
+.results-meta-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 12px;
+}
+
+.results-meta-header h3 {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.results-meta-header span {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.search-results-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 24px;
+}
+
+.search-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 20px;
+  color: var(--text-secondary);
+  text-align: center;
+  gap: 16px;
+}
+
+.empty-search-icon {
+  opacity: 0.4;
+}
